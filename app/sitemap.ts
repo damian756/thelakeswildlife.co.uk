@@ -7,6 +7,9 @@ const baseUrl = "https://www.thelakeswildlife.co.uk";
 // Date the species data last changed. Update it when content/species/*.json changes.
 const SPECIES_UPDATED = new Date("2026-11-11");
 
+// The blog index changes whenever a post is added or updated: its date is the newest post's, read from BLOG_POSTS.
+const BLOG_INDEX_UPDATED = new Date(Math.max(...BLOG_POSTS.map((p) => new Date(p.updated ?? p.date).getTime())));
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const categories = ["birds", "insects", "plants", "mammals"] as const;
 
@@ -52,7 +55,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/mammal-watching-guide`, lastModified: new Date("2026-11-11"), changeFrequency: "monthly", priority: 0.8 },
     { url: `${baseUrl}/upland-habitats`, lastModified: new Date("2026-11-11"), changeFrequency: "monthly", priority: 0.8 },
     { url: `${baseUrl}/woodland-habitats`, lastModified: new Date("2026-11-11"), changeFrequency: "monthly", priority: 0.8 },
-    { url: `${baseUrl}/blog`, lastModified: new Date("2026-11-11"), changeFrequency: "weekly", priority: 0.8 },
+    { url: `${baseUrl}/blog`, lastModified: BLOG_INDEX_UPDATED, changeFrequency: "weekly", priority: 0.8 },
     { url: `${baseUrl}/photo-credits`, lastModified: new Date("2026-11-11"), changeFrequency: "monthly", priority: 0.3 },
     { url: `${baseUrl}/contact`, lastModified: new Date("2026-11-11"), changeFrequency: "yearly", priority: 0.4 },
     { url: `${baseUrl}/advertise`, lastModified: new Date("2026-11-11"), changeFrequency: "yearly", priority: 0.4 },
