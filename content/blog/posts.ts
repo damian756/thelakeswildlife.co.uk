@@ -17,6 +17,8 @@ export interface BlogPost {
   metaDescription: string;
   heroWikipediaTitle?: string;
   heroLocalSrc?: string; // overrides Wikipedia fetch when set
+  /** CSS object-position for the hero crop, when the subject is off centre (e.g. "center 20%"). Default: centre. */
+  heroObjectPosition?: string;
   heroAlt: string;
   intro: string;
   sections: {
@@ -59,6 +61,146 @@ export const BLOG_CATEGORIES: Record<BlogCategory, { label: string; description:
 };
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "otters-lake-district",
+    category: "species-spotlight",
+    categoryLabel: "Species Spotlights",
+    title: "Otters in the Lake District: Where to Look",
+    date: "2026-12-20",
+    metaDescription:
+      "Otters in and around the Lake District: the Leighton Moss hides, the Derwent and Eden rivers, and the tracks and spraints that show an otter has been by.",
+    heroLocalSrc: "/images/species/mammals/otter.jpg",
+    heroObjectPosition: "center 20%",
+    heroAlt: "An otter resting on a rock, with moss behind it",
+    intro:
+      "Otters live on the rivers and lakes of the Lake District, but on fresh water they are largely nocturnal, so few people see one. The best chance nearby is RSPB Leighton Moss, just south of the National Park, where otters can be seen all year and, in December 2026, were seen from the hides most days. Elsewhere you are more likely to find the signs they leave.",
+    sections: [
+      {
+        heading: "How otters came back",
+        body: [
+          "Otters nearly died out in some parts of the UK between the 1950s and the 1970s, the Mammal Society says. The main cause was organochlorine pesticides used in farming, which seeped into rivers and lakes and cut the fish stocks otters depend on.",
+          "Bans and limits on those chemicals, stronger protection for otters and cleaner water let them recover. Otters were also released in some areas in the 1980s and 1990s, and the last captive-bred otter was let go in 1999. They now live in most of the British Isles, though they are still absent from parts of central and southern England.",
+          "They still face threats. The Mammal Society names road traffic, crayfish traps set illegally, fyke nets and damage to their habitat.",
+        ],
+      },
+      {
+        heading: "Leighton Moss, just outside the park",
+        body: [
+          "RSPB Leighton Moss, near Silverdale in Lancashire (LA5 0SW), has the largest reedbed in north-west England. The RSPB says otters can be seen there all year. In its sightings update of 10 December 2026 it reported otters most days from the Causeway, Lower and Lilian's hides, including a couple of young ones.",
+          "The reserve has seven hides and one viewpoint, all open from dawn to dusk, and every hide is wheelchair accessible. The main car park has 90 spaces and is open from dawn to dusk. Silverdale station is a five-minute walk away.",
+          "RSPB members go in free. A non-member adult pays £10, a child £5 and a student £7. The first child, under-5s, 16 to 24 year olds and carers go free, and entry is half price if you arrive by bike or public transport. Dogs are allowed on the Causeway, a public footpath and bridleway, but not on the main reserve footpaths.",
+        ],
+      },
+      {
+        heading: "Rivers and lakes in the National Park",
+        body: [
+          "Two river systems in and around the National Park are protected partly for their otters. The River Derwent and Bassenthwaite Lake form a Special Area of Conservation, and the Joint Nature Conservation Committee (JNCC) describes them as good otter habitat in a relatively upland setting. The River Eden, whose protected site takes in Ullswater, is listed as an example of lowland otter habitat.",
+          "The National Park Authority names otters among the wildlife of the park's lakes, tarns, rivers and becks, along with dippers and Arctic charr. Much of this land is private, and JNCC points out that a protected site gives no right of public access, so keep to public footpaths and lakeshores.",
+          "On fresh water, otters are largely nocturnal and only occasionally come out by day, the Mammal Society says. You are far more likely to find their signs than to see the animal.",
+        ],
+      },
+      {
+        heading: "Signs that an otter has been by",
+        body: [
+          "Spraints are otter droppings, used to mark a territory. The Mammal Society says they are packed with fish scales, bones and bits of shell, bound with a black, oily goo when fresh, and smell of fish with a hint of jasmine tea.",
+          "Tracks show in mud and sand near water. They are 40 to 80 mm across with four or five toes. Claw marks usually do not show, but you can sometimes see the webbing between the toes.",
+          "Otters drag fish up the bank to eat them and leave the head behind. Mussel and crab shells with bite marks, and leftover crayfish claws, are other signs. A holt, the den where an otter rests and raises its cubs, may be among tree roots, bushes or boulders, or in a small hole in the bank. Spraints, tracks and smooth, worn ground at an entrance give one away.",
+        ],
+      },
+      {
+        heading: "Otter or mink?",
+        body: [
+          "The animal the Mammal Society warns you not to confuse with an otter is the American mink. A mink is smaller than a domestic cat, with a pointed muzzle. Its coat is dark brown and the same colour all over apart from a white chin, and its tail is fluffy and blunt.",
+          "An otter is larger than a cat, with a broader muzzle, a lighter mid-brown coat and a paler underside. Its tail is strong and muscular and tapers to a point. An adult otter is 60 to 80 cm long, with a tail of 32 to 56 cm, and weighs 6 to 8 kg.",
+        ],
+      },
+      {
+        heading: "Watching without disturbing them",
+        body: [
+          "Otters are a European protected species. Natural England's guidance says it is an offence under the Conservation of Habitats and Species Regulations 2017 to deliberately disturb them, or to damage or destroy their breeding sites and resting places, even when no otter is there.",
+          "Under the Wildlife and Countryside Act 1981 it is also an offence to intentionally or recklessly disturb an otter while it is in a place it uses for shelter, or to block its way in.",
+          "You do not need a licence to watch, film or photograph otters if you do not disturb them. You would need one to interfere with an occupied holt, and the guidance also lists flying a drone overhead among the things that can need a licence. Watch from the path and keep well away from any holt you find.",
+        ],
+      },
+    ],
+    tags: ["otter", "Leighton Moss", "River Derwent", "Bassenthwaite", "spraints", "mammals"],
+    links: [
+      { href: "/mammals/otter", label: "Otter: species guide" },
+      { href: "/nature/leighton-moss-rspb", label: "Leighton Moss RSPB: bitterns, otters and marsh harriers" },
+      { href: "/mammal-watching-guide", label: "Mammal watching in the Lake District" },
+      { href: "/blog/lake-district-wildlife-january", label: "January wildlife in the Lake District" },
+    ],
+  },
+
+  {
+    slug: "lake-district-wildlife-january",
+    category: "seasonal-watching",
+    categoryLabel: "Seasonal Watching",
+    title: "January Wildlife in the Lake District",
+    date: "2026-12-20",
+    metaDescription:
+      "Lake District wildlife in January: redwings and fieldfares, singing mistle thrushes, dippers on the becks, red squirrel chases and the Leighton Moss starlings.",
+    heroLocalSrc: "/images/species/birds/redwing.jpg",
+    heroObjectPosition: "center 30%",
+    heroAlt: "A redwing standing on short grass",
+    intro:
+      "In January the Lake District's winter visitors are still here, and some of its residents are starting to breed. Flocks of redwings and fieldfares feed on the berries, while red squirrels begin their mating chases. This is what to look for this month, and where to find it.",
+    sections: [
+      {
+        heading: "Winter thrushes",
+        body: [
+          "Redwings and fieldfares are thrushes that spend the winter in the UK. The RSPB says fieldfares start arriving from Scandinavia, western Russia and eastern Europe in October and roam the countryside in flocks until April, often with redwings, and the two species often come in to roost together at dusk. Wild Haweswater lists both among its winter birds, feeding on berries before they fly north to Scandinavia to breed.",
+          "A fieldfare is bigger than a blackbird, with a blue-grey head and rump and a loud 'chack-chack' call. The redwing is the UK's smallest true thrush: look for the creamy stripe above its eye and the orange-red patch on its flanks. Redwings wander in search of fruit, and the RSPB says the birds you see this winter may be in the UK for their first and last time.",
+          "Mistle thrushes are among the first birds to sing in winter, from late December, the RSPB says. It suggests listening from the tops of tall trees on milder January mornings, especially near hollies covered in berries. In winter a mistle thrush will guard a holly or rowan and chase off blackbirds and redwings that come for the berries.",
+        ],
+      },
+      {
+        heading: "Dippers on the becks",
+        body: [
+          "The dipper is the UK's only aquatic songbird, the RSPB says. It lives on fast-flowing, stony streams and walks into and under the water to hunt insect larvae and freshwater shrimps. The name comes from the way it bobs up and down when it stands on a rock.",
+          "Look for a stout, dark bird with a white throat and breast, standing on a stone in fast, shallow water with its tail cocked. The BTO says dippers keep to these streams in winter as well as in the breeding season, and breeding pairs defend a territory along a stretch of water. Dippers are on the UK Amber list after a long downward trend.",
+          "The National Park Authority names the River Greta by Burns Wood, near Threlkeld, as a place to see dippers and grey wagtails. At Wild Haweswater, the reserve says, dippers plunge into the fast-flowing streams.",
+        ],
+      },
+      {
+        heading: "Ducks on the lakes",
+        body: [
+          "The RSPB says goldeneye from northern Europe visit the UK in winter, and the National Park Authority's list of winter birds for the park includes goosander, tufted duck, great crested grebes and cormorants. The winter wildfowl guide on this site covers where to watch on Ullswater, Windermere and Coniston.",
+          "Just south of the park, the RSPB says winter at Leighton Moss is good for ducks such as teal, pintail, shoveler and goldeneye, with hundreds of waders on the saltmarsh, among them redshank, knot and lapwing.",
+        ],
+      },
+      {
+        heading: "Starling roosts and marsh harriers",
+        body: [
+          "Starlings come in to roost at Leighton Moss from November to early February, the RSPB says, and the time to watch is an hour before dusk. It cannot promise a roost, because the birds move around the local area. When they do roost on the reserve, it recommends the Skytower for a view across the whole reserve, and it posts news of murmurations on its webpage and social media.",
+          "In its update of 10 December 2026, the RSPB said the starlings were roosting closer to Lower Hide and were best seen from the Causeway or Lower hides. Bitterns were being seen from the same two hides most days, and marsh harriers from most hides. The hides are open from dawn to dusk, and the reserve is near Silverdale (LA5 0SW).",
+          "Cumbria Wildlife Trust says winter is the time to look for marsh harriers at Foulshaw Moss, its peat bog near Witherslack (LA11 6SN). In December 2026 the Trust's page said the boardwalks were closed because the weather had made them very slippery, so check before you go.",
+        ],
+      },
+      {
+        heading: "Red squirrels start their chases",
+        body: [
+          "Red squirrels do not hibernate. Red Squirrels Northern England says their breeding season starts with mating chases in January, and the first litter of three or four young, called kittens, is born in March. Food is plentiful in autumn and winter, when the trees are rich with seeds. Look on the forest floor for cone cores with the scales gnawed off, left where a squirrel has been feeding.",
+          "Forestry England says you may see red squirrels in Dodd Wood, above Bassenthwaite Lake, throughout the year; the car park there is open 24 hours. At Whinlatter, Red Squirrels Northern England says, reds can be seen on any of the forest walks. Whinlatter's main car park is open from 8.30am to 8.30pm, and its visitor centre is closed from 11 to 15 January and from 18 to 22 January 2027.",
+        ],
+      },
+      {
+        heading: "The Big Garden Birdwatch",
+        body: [
+          "The RSPB's Big Garden Birdwatch runs from 29 to 31 January 2027. You spend an hour watching the birds in your garden or local patch, record the ones that land, and send the RSPB what you saw, online or by post, even if that is nothing.",
+          "Redwings are unlikely to be on your list. The RSPB says they rarely come into gardens, except in the coldest weather, when snow covers the fields.",
+        ],
+      },
+    ],
+    tags: ["January", "winter wildlife", "redwing", "fieldfare", "dipper", "starlings", "Leighton Moss"],
+    links: [
+      { href: "/seasonal/winter-wildfowl", label: "Winter wildfowl on the Lake District lakes" },
+      { href: "/nature/leighton-moss-rspb", label: "Leighton Moss RSPB: bitterns, otters and marsh harriers" },
+      { href: "/seasonal/red-squirrel-watching", label: "Red squirrel watching in the Lake District" },
+      { href: "/birds/dipper", label: "Dipper: species guide" },
+    ],
+  },
+
   {
     slug: "wildlife-hides-lake-district",
     category: "habitat-guides",
