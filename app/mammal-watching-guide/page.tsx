@@ -112,65 +112,65 @@ export default function MammalWatchingGuidePage() {
         </div>
 
         <div className="prose prose-slate max-w-none">
-          <h2>Red deer</h2>
-          <p>
+          <h2 className="font-display text-xl font-bold text-[var(--fell)] mt-8 mb-3 first:mt-0 text-balance">Red deer</h2>
+          <p className="text-[var(--slate)] text-sm leading-relaxed mb-3">
             Red deer are the largest wild land mammal in Britain. Martindale in the eastern Lakes is the main stronghold: the Dalemain Estate says it is home to the oldest native, pure-bred red deer population in the UK. Grizedale Forest in the south holds deer throughout the year, though the Mammal Society says southern Lake District populations are now almost entirely red-sika hybrids. The Caldbeck Fells and parts of the western fells also hold deer.
           </p>
-          <p>
+          <p className="text-[var(--slate)] text-sm leading-relaxed mb-3">
             The October rut is the event. Stags roar, fight, and herd hinds throughout the month. Martindale at dawn in the second week of October is well worth the early start. The stags are visible on the open hillside, the roaring carries across the valley, and the light at that time of year makes every photograph worth taking.
           </p>
-          <p>
+          <p className="text-[var(--slate)] text-sm leading-relaxed mb-3">
             Outside the rut, red deer are most visible at dawn and dusk. They move onto open ground from cover in low light. On the fell tops above Grizedale in November, a herd of hinds on the skyline at first light is a regular sight. Binoculars are enough for most views; a telescope is worth it for the Martindale rut if you want detail at distance.
           </p>
 
-          <h2>Otter</h2>
-          <p>
+          <h2 className="font-display text-xl font-bold text-[var(--fell)] mt-8 mb-3 first:mt-0 text-balance">Otter</h2>
+          <p className="text-[var(--slate)] text-sm leading-relaxed mb-3">
             Otters are resident on most of the major rivers and lake systems in the Lake District. They were absent or very scarce in the 1970s and 1980s due to organochlorine pesticide contamination of river systems. The recovery since the 1990s has been substantial and otter sightings are now regular across the county.
           </p>
-          <p>
+          <p className="text-[var(--slate)] text-sm leading-relaxed mb-3">
             Leighton Moss RSPB (LA5 0SW) near Silverdale is a good place to see otters. The RSPB reports otters most days from the Causeway, Lower and Lilian&apos;s hides.
           </p>
-          <p>
+          <p className="text-[var(--slate)] text-sm leading-relaxed mb-3">
             On the rivers, look for otters along the Rothay between Grasmere and Ambleside, the Brathay near Skelwith Bridge, and the Kent near Kendal. Dawn on a quiet stretch of river, with the light coming up, is a good time to look. Look for spraints (droppings) on prominent rocks at the water's edge as an indicator of regular otter use.
           </p>
 
-          <h2>Red squirrel</h2>
-          <p>
+          <h2 className="font-display text-xl font-bold text-[var(--fell)] mt-8 mb-3 first:mt-0 text-balance">Red squirrel</h2>
+          <p className="text-[var(--slate)] text-sm leading-relaxed mb-3">
             The Lake District holds the largest red squirrel population in England. Grizedale Forest (LA22 0QJ) and Whinlatter Forest (CA12 5TW) are two of the main visitor sites; Whinlatter's visitor centre has a red squirrel experience. Haweswater, the Forestry England woodlands above Thirlmere, and the National Trust woodlands around Ullswater all hold squirrels.
           </p>
-          <p>
+          <p className="text-[var(--slate)] text-sm leading-relaxed mb-3">
             Morning is reliably the best time. The squirrels are most active in the first few hours after dawn. In autumn they are busy caching food and seen more frequently on the forest floor. In summer they spend more time at height in the canopy, so early morning when they descend to feed is the opportunity.
           </p>
 
-          <h2>Pine marten</h2>
-          <p>
+          <h2 className="font-display text-xl font-bold text-[var(--fell)] mt-8 mb-3 first:mt-0 text-balance">Pine marten</h2>
+          <p className="text-[var(--slate)] text-sm leading-relaxed mb-3">
             By 1915 pine martens were confined to a few remote areas of Britain. The Vincent Wildlife Trust says they are now spreading from southern Scotland and naturally recolonising parts of Cumbria and Northumberland, although they are still scarce in England. The Trust&apos;s own reintroductions in England were in the Forest of Dean (2019 to 2021) and Devon (2024 to 2025). In the Lake District, a project led by the University of Cumbria released 13 in Grizedale Forest and the Rusland Valley in autumn 2024. A second round followed in 2025, and kits have been born here since. More is in <Link href="/blog/pine-martens-lake-district" className="text-[var(--lichen)] font-medium underline underline-offset-2 hover:text-[var(--fell)]">pine martens in the Lake District: where they are now</Link>.
           </p>
-          <p>
+          <p className="text-[var(--slate)] text-sm leading-relaxed mb-3">
             Pine martens are most active at night and at dusk. They are cat-sized, dark brown with a pale yellow-cream chest patch (the bib), and move through the tree canopy with remarkable speed. They are opportunistic feeders: berries, birds, small mammals, eggs, carrion. A bird feeder in the right woodland edge habitat can attract pine martens to close range.
           </p>
-          <p>
+          <p className="text-[var(--slate)] text-sm leading-relaxed mb-3">
             Trail cameras are the most effective way to confirm pine marten presence in an area. If you are staying in a woodland property in the central Lakes, a camera trap placed near the woodland edge or near a bird feeder in September or October stands a reasonable chance. Report confirmed sightings to the Vincent Wildlife Trust to contribute to the monitoring programme.
           </p>
 
-          <h2>Badger</h2>
-          <p>
+          <h2 className="font-display text-xl font-bold text-[var(--fell)] mt-8 mb-3 first:mt-0 text-balance">Badger</h2>
+          <p className="text-[var(--slate)] text-sm leading-relaxed mb-3">
             Badgers are widespread across the Lake District in suitable lowland habitat. The classic habitat is a sloping woodland edge with well-drained earthworm-rich soil. Badger setts are substantial earthworks with multiple entrance tunnels, recognisable by the spoil heaps of excavated soil and the well-worn paths radiating from the entrance.</p>
-          <p>
+          <p className="text-[var(--slate)] text-sm leading-relaxed mb-3">
             The National Trust runs badger watching events at several properties in spring and early summer when badger cubs are emerging from the sett for the first time. These guided events are the most reliable way to guarantee a sighting without having to find and watch a sett independently. April and May are the best months for cubs.
           </p>
-          <p>
+          <p className="text-[var(--slate)] text-sm leading-relaxed mb-3">
             Independent sett watching requires finding an active sett, then sitting quietly downwind of the entrance before dusk. The badgers emerge at varying times depending on season and disturbance, but May to August gives the longest evenings and the best chance of cubs playing outside the sett before dark.
           </p>
 
-          <h2>Smaller mammals</h2>
-          <p>
+          <h2 className="font-display text-xl font-bold text-[var(--fell)] mt-8 mb-3 first:mt-0 text-balance">Smaller mammals</h2>
+          <p className="text-[var(--slate)] text-sm leading-relaxed mb-3">
             Mountain hares were released in the Lake District in the late 1800s, but the Mammal Society says only the hares taken to the Peak District survived. In England they now live only in the Peak District.
           </p>
-          <p>
+          <p className="text-[var(--slate)] text-sm leading-relaxed mb-3">
             Water voles had vanished from the Lake District, the Eden Rivers Trust says. Since 2023 the Trust and its partners have released several hundred, and reintroduced water voles now live in the becks at Wild Haweswater. They are well-camouflaged and require deliberate searching of bankside vegetation on sunny days in the middle of the day when they are most active. The characteristic feeding stations, nibbled grass stems and food scraps on flat rocks at the water&apos;s edge, are a reliable indicator.
           </p>
-          <p>
+          <p className="text-[var(--slate)] text-sm leading-relaxed mb-3">
             Stoats and weasels are present throughout the fells, though rarely seen. Stoats can be more visible in winter when they turn white (ermine). Short-tailed voles and wood mice are abundant and draw in the predators, so a quiet sit in moorland or woodland edge habitat at dusk often produces stoat or weasel activity.
           </p>
         </div>
