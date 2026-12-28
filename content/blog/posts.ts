@@ -102,15 +102,15 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Your chances of seeing one",
         body: [
-          "Slim. Cumbria Wildlife Trust calls the pine marten mostly nocturnal and very hard to spot, and Forestry England says it is most active at dusk and dawn and rarely seen. Martens do not hibernate, so they are about all winter, and they have to feed at least once every few days.",
-          "There is no hide or viewpoint for them in the Lake District. The Hardknott project's own suggestion is to keep an eye on the road if you are driving late in the evening. Roads are a danger to them, so slow down through woodland after dark.",
+          "Slim. Cumbria Wildlife Trust calls the pine marten mostly nocturnal and very hard to spot, and Forestry England says it is active at dusk and dawn and rarely seen. Martens do not hibernate, so they are about all winter, and they have to feed at least once every few\u00a0days.",
+          "We found no hide or viewpoint for them in the Lake District. The Hardknott project's own suggestion is to keep an eye on the road if you are driving late in the evening. Roads are a danger to them, so slow down through woodland after dark.",
           "Look for an animal about the size of a domestic cat, with a long body, dark brown fur and a long, bushy tail. The patch on the throat, called the bib, is creamy yellow. Its shape is different on every marten, which is how the people watching the cameras tell them apart.",
         ],
       },
       {
         heading: "Signs that one has been by",
         body: [
-          "Droppings, called scats, are the likeliest sign. Martens leave them on forest tracks and on boulders to mark a territory. They may hold fur, feathers, bones or seeds, and can turn blue or red in summer when the animals are eating berries. Cumbria Wildlife Trust says the smell has been compared to parma violets.",
+          "Droppings, called scats, are one sign. Martens leave them on forest tracks and on boulders to mark a territory. They may hold fur, feathers, bones or seeds, and can turn blue or red in summer when the animals are eating berries. Cumbria Wildlife Trust says the smell has been compared to parma violets.",
           "Footprints are harder. The Mammal Society says a print is about 3.5 cm wide and 4 cm long with five toes, and is easily confused with a polecat's or a\u00a0mink's.",
         ],
       },
@@ -118,13 +118,13 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "What it means for red squirrels",
         body: [
           "Martens do eat squirrels, but not many red ones. The Vincent Wildlife Trust says studies in Britain and Ireland have found few red squirrels in their diet. Voles are an important food in Britain, and martens also take birds, insects, fungi, fruit and nuts.",
-          "Grey squirrels do worse. Research in Ireland and Scotland has shown grey numbers falling, and reds moving back into woods, where martens have recovered. The Trust says scientists are not yet sure why. The University of Cumbria hopes the same will happen here, because greys pass on squirrel pox, which is deadly to reds.",
+          "Grey squirrels do worse. Research in Ireland and Scotland has shown grey numbers falling, and reds moving back into woods, where martens have recovered. The Trust says scientists are not yet sure why, and the Mammal Society notes research suggesting it only happens where martens are very numerous. The University of Cumbria hopes the same will happen here, because greys pass on squirrel pox, which is deadly to reds.",
         ],
       },
       {
         heading: "If you see one",
         body: [
-          "Note the place, the date and the time, and send the sighting to the Vincent Wildlife Trust, which keeps a map of records. A photo that shows the bib is the most useful.",
+          "Note the place, the date and the time, and send the sighting to the Vincent Wildlife Trust, which keeps a map of records. A photo that shows the bib can help tell which animal it was.",
           "Pine martens and their dens are protected by the Wildlife and Countryside Act 1981 and must not be disturbed without a licence. If you come across a den or a den box, move away, and keep the exact spot out of anything you post online.",
         ],
       },
@@ -168,7 +168,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Other reserves with adders",
         body: [
-          "Meathop Moss, also near Witherslack (LA11 6RE), is another Cumbria Wildlife Trust bog where visitors are told to watch for adders. The path out to the open moss and back is 1 km, and dogs go on a lead.",
+          "Meathop Moss, also near Witherslack (LA11 6RE), is another Cumbria Wildlife Trust bog where visitors are told to watch for adders. The path out to the open moss and back is 1 km, and dogs go on a lead. The Trust says rising water has made the usual way in unusable, and that it has put in a temporary one, so take care there.",
           "Two more are north of the National Park, towards the Solway. At Drumburgh Moss (CA7 5DR), Cumbria Wildlife Trust says summer is the time to find adders and common lizards basking. Finglandrigg Woods, a National Nature Reserve about 8 miles west of Carlisle, lists the adder among its rarer species. Natural England asks for dogs to be kept on a lead there at all times, because a disturbed adder could\u00a0bite.",
         ],
       },
@@ -182,7 +182,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "Watching without disturbing them",
         body: [
-          "The Woodland Trust says adders are sensitive to vibration and slip away when they feel footsteps. Walk slowly, stop often, and look a few metres ahead along the sunny edge of the path. If you find one, stay where you are and let it settle.",
+          "The Woodland Trust says adders are sensitive to vibration and slip away when they feel footsteps. Tread lightly and look well ahead. If you see one, West Cumbria Rivers Trust says to stop and walk carefully around it.",
           "Never try to touch or move one. Cumbria Wildlife Trust says most bites happen when an adder is trodden on or picked up. It is against the law to kill or injure an adder on purpose, and ARC calls the species a major conservation concern because of its recent\u00a0declines.",
         ],
       },

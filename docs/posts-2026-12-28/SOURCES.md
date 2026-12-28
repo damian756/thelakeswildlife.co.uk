@@ -43,3 +43,9 @@ Internal notes, not linked from the site. Every source below was read on 28 Dec 
 - **Woodland Trust, adder**, https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/animals/reptiles-and-amphibians/adder/: sensitive to vibration.
 - **NHS, snake bites**, https://www.nhs.uk/conditions/snake-bites/ (reviewed 17 July 2026): 999 or A&E, do not drive, what to do and not do.
 - **PDSA, snake bites in dogs**, https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/conditions/snake-bites-in-dogs: first aid; February to October, most in June to August; most recover, some die.
+
+---
+
+## Independent read (28 Dec 2026)
+
+A separate reader checked both posts against the saved pages, without these notes. Fixed after it: what to do on meeting an adder is now West Cumbria Rivers Trust's wording ("stop and walk carefully around it"); Meathop Moss's temporary way in (Cumbria Wildlife Trust's page) is mentioned; "We found no hide" in place of "There is no hide"; the Mammal Society's note that the effect on grey squirrels may need many martens; Forestry England's "active at dusk and dawn", not "most active". The NHS and PDSA advice matches, and no den, den box or hibernation place is given.
