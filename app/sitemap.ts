@@ -52,7 +52,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/seasonal/red-squirrel-watching`, lastModified: new Date("2026-11-11"), changeFrequency: "monthly", priority: 0.7 },
     { url: `${baseUrl}/seasonal/winter-wildfowl`, lastModified: new Date("2026-11-11"), changeFrequency: "monthly", priority: 0.7 },
     { url: `${baseUrl}/fishing-guide`, lastModified: new Date("2026-11-11"), changeFrequency: "monthly", priority: 0.8 },
-    { url: `${baseUrl}/mammal-watching-guide`, lastModified: new Date("2026-11-11"), changeFrequency: "monthly", priority: 0.8 },
+    { url: `${baseUrl}/mammal-watching-guide`, lastModified: new Date("2026-12-28"), changeFrequency: "monthly", priority: 0.8 },
     { url: `${baseUrl}/upland-habitats`, lastModified: new Date("2026-11-11"), changeFrequency: "monthly", priority: 0.8 },
     { url: `${baseUrl}/woodland-habitats`, lastModified: new Date("2026-11-11"), changeFrequency: "monthly", priority: 0.8 },
     { url: `${baseUrl}/blog`, lastModified: BLOG_INDEX_UPDATED, changeFrequency: "weekly", priority: 0.8 },

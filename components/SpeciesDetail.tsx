@@ -307,6 +307,11 @@ export function SpeciesDetail({ category, species, related, slug }: SpeciesDetai
                     → Martindale guide
                   </Link>
                 )}
+                {species.post && (
+                  <Link href={species.post.href} className="mt-2 flex items-center gap-1.5 text-sm font-medium text-[var(--lichen)] hover:text-[var(--fell)] transition">
+                    → {species.post.label}
+                  </Link>
+                )}
               </div>
             )}
           </section>

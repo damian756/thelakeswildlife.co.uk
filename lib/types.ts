@@ -39,6 +39,8 @@ export interface Species {
   whereToSee: string;
   /** Short primary location, shown as a pill and in the meta description, e.g. "RSPB Haweswater", "Grizedale Forest" */
   shortLocation?: string;
+  /** A post about this species on the site, linked under "Where to See It". */
+  post?: { href: string; label: string };
   /**
    * Place phrase for the title and description when "in the Lake District" would overstate
    * where the species is found, e.g. "on Whitbarrow" for the high brown fritillary.

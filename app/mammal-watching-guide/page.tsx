@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "Are there pine martens in the Lake District?",
-    a: "Pine martens are spreading from southern Scotland and naturally recolonising parts of Cumbria, the Vincent Wildlife Trust says, but they are still scarce in England. Trail cameras sometimes pick them up at night. Report any sighting to the Vincent Wildlife Trust.",
+    a: "Yes. A project led by the University of Cumbria released 13 in Grizedale Forest and the Rusland Valley in autumn 2024, with a second round in 2025. Pine martens are also spreading from southern Scotland and naturally recolonising parts of Cumbria, the Vincent Wildlife Trust says, but they are still scarce in England. Trail cameras sometimes pick them up at night. Report any sighting to the Vincent Wildlife Trust.",
   },
   {
     q: "Where can I see badgers in the Lake District?",
@@ -144,7 +144,7 @@ export default function MammalWatchingGuidePage() {
 
           <h2>Pine marten</h2>
           <p>
-            By 1915 pine martens were confined to a few remote areas of Britain. The Vincent Wildlife Trust says they are now spreading from southern Scotland and naturally recolonising parts of Cumbria and Northumberland, although they are still scarce in England. The Trust&apos;s own reintroductions in England were in the Forest of Dean (2019 to 2021) and Devon (2024 to 2025).
+            By 1915 pine martens were confined to a few remote areas of Britain. The Vincent Wildlife Trust says they are now spreading from southern Scotland and naturally recolonising parts of Cumbria and Northumberland, although they are still scarce in England. The Trust&apos;s own reintroductions in England were in the Forest of Dean (2019 to 2021) and Devon (2024 to 2025). In the Lake District, a project led by the University of Cumbria released 13 in Grizedale Forest and the Rusland Valley in autumn 2024. A second round followed in 2025, and kits have been born here since. More is in <Link href="/blog/pine-martens-lake-district" className="text-[var(--lichen)] font-medium underline underline-offset-2 hover:text-[var(--fell)]">pine martens in the Lake District: where they are now</Link>.
           </p>
           <p>
             Pine martens are most active at night and at dusk. They are cat-sized, dark brown with a pale yellow-cream chest patch (the bib), and move through the tree canopy with remarkable speed. They are opportunistic feeders: berries, birds, small mammals, eggs, carrion. A bird feeder in the right woodland edge habitat can attract pine martens to close range.

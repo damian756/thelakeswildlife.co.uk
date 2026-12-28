@@ -8,7 +8,7 @@ Internal notes, not linked from the site. Every source below was read on 28 Dec 
 
 - **Slug:** `pine-martens-lake-district`. **Live address (once pushed):** https://www.thelakeswildlife.co.uk/blog/pine-martens-lake-district
 - **Search terms:** "pine martens lake district", "pine marten cumbria", "pine martens grizedale".
-- **Why:** the site's species page and mammal guide say martens are recolonising Cumbria on their own, and do not mention the releases of 2024 and 2025.
+- **Why:** the site's species page and mammal guide say martens are recolonising Cumbria on their own, and did not mention the releases of 2024 and 2025. Both were put right the same day, after the posts went live, from the sources below, with a link to this post (`post` is a new optional field on a species).
 - **Internal links:** `/mammals/pine-marten`, `/nature/grizedale-forest`, `/seasonal/red-squirrel-watching`, `/mammal-watching-guide`.
 - **Image:** `/images/species/mammals/pine-marten.jpg`, already in the repo; caroline legg, CC BY 2.0, Wikimedia Commons (credit printed on the hero). Not the lead of any other post.
 
