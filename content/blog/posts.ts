@@ -62,6 +62,155 @@ export const BLOG_CATEGORIES: Record<BlogCategory, { label: string; description:
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "pine-martens-lake-district",
+    category: "species-spotlight",
+    categoryLabel: "Species Spotlights",
+    title: "Pine Martens in the Lake District: Where They Are Now",
+    date: "2026-12-28",
+    metaDescription:
+      "Pine martens are back in the Lake District: the releases of 2024 and 2025, where they have spread since, the signs they leave and what to do if you see one.",
+    heroLocalSrc: "/images/species/mammals/pine-marten.jpg",
+    heroObjectPosition: "center 25%",
+    heroAlt: "A pine marten standing on a lichen-covered branch, showing its cream throat patch",
+    intro:
+      "Pine martens are back in the Lake District, though very few people will see one. In autumn 2024, 13 pine martens from the Scottish Highlands were released in Grizedale Forest and the Rusland Valley, and a second round of trapping and releases followed in 2025. Kits have been born in the Lake District since. This is what is known so far, the signs a marten leaves, and what to do if you see one.",
+    sections: [
+      {
+        heading: "How Cumbria lost its pine martens",
+        body: [
+          "Pine martens were common in Cumbria until the late 19th century, the University of Cumbria says. They declined as woodland was lost and they were hunted as vermin. By 1915, according to the Vincent Wildlife Trust, the species was confined to a few of the more remote parts of Britain and Ireland.",
+          "The old names stayed on the map. The Restoring Hardknott Forest project, run by the University of Leeds, counts seven Mart Crags and five Mart Bields in Cumbria. A bield is a shelter in Cumbrian dialect.",
+          "In September 2022 the University of Cumbria reported one on a remote camera in Grizedale Forest. It was the first confirmed sighting in the south of the county for more than ten years.",
+        ],
+      },
+      {
+        heading: "The releases of 2024 and 2025",
+        body: [
+          "The South Cumbria Pine Marten Recovery Project is led by the University of Cumbria. Its first release was of 13 adults, eight females and five males, moved under licence from strong populations in the Scottish Highlands to Grizedale Forest and the Rusland Valley. Forestry England, Natural England, Cumbria Wildlife Trust and the National Park Authority are among those who have supported it.",
+          "Writing in April 2026, the Hardknott project said the licence allowed up to 32 animals to be moved in total, with one trapping trip in 2024 and another in 2025. Each marten was checked by a vet and fitted with a radio collar made to fall off after about 12 months.",
+          "The females moved in 2024 would already have been pregnant, and the same account says kits have been born in the Lake District since. Numbers will grow slowly. The Vincent Wildlife Trust says martens do not breed until they are two or three years old, and have one litter a year, usually of one to three kits.",
+        ],
+      },
+      {
+        heading: "Where they are now",
+        body: [
+          "They travel. The Hardknott project says one female went from the south of the Lakes to the north in a matter of days, and that a marten has been caught on camera at Hardknott Forest in the Duddon valley.",
+          "At Thirlmere, a camera recorded a marten in January 2025, the first confirmed there in 40 years, the John Muir Trust says. A young female settled there in September 2025 and a large male had joined her by Christmas. In January 2026 the John Muir Trust hoped the pair would stay together and have kits in\u00a02027.",
+          "We found no published count of how many there are now, so treat any figure for the whole Lake District with\u00a0care.",
+        ],
+      },
+      {
+        heading: "Your chances of seeing one",
+        body: [
+          "Slim. Cumbria Wildlife Trust calls the pine marten mostly nocturnal and very hard to spot, and Forestry England says it is most active at dusk and dawn and rarely seen. Martens do not hibernate, so they are about all winter, and they have to feed at least once every few days.",
+          "There is no hide or viewpoint for them in the Lake District. The Hardknott project's own suggestion is to keep an eye on the road if you are driving late in the evening. Roads are a danger to them, so slow down through woodland after dark.",
+          "Look for an animal about the size of a domestic cat, with a long body, dark brown fur and a long, bushy tail. The patch on the throat, called the bib, is creamy yellow. Its shape is different on every marten, which is how the people watching the cameras tell them apart.",
+        ],
+      },
+      {
+        heading: "Signs that one has been by",
+        body: [
+          "Droppings, called scats, are the likeliest sign. Martens leave them on forest tracks and on boulders to mark a territory. They may hold fur, feathers, bones or seeds, and can turn blue or red in summer when the animals are eating berries. Cumbria Wildlife Trust says the smell has been compared to parma violets.",
+          "Footprints are harder. The Mammal Society says a print is about 3.5 cm wide and 4 cm long with five toes, and is easily confused with a polecat's or a\u00a0mink's.",
+        ],
+      },
+      {
+        heading: "What it means for red squirrels",
+        body: [
+          "Martens do eat squirrels, but not many red ones. The Vincent Wildlife Trust says studies in Britain and Ireland have found few red squirrels in their diet. Voles are an important food in Britain, and martens also take birds, insects, fungi, fruit and nuts.",
+          "Grey squirrels do worse. Research in Ireland and Scotland has shown grey numbers falling, and reds moving back into woods, where martens have recovered. The Trust says scientists are not yet sure why. The University of Cumbria hopes the same will happen here, because greys pass on squirrel pox, which is deadly to reds.",
+        ],
+      },
+      {
+        heading: "If you see one",
+        body: [
+          "Note the place, the date and the time, and send the sighting to the Vincent Wildlife Trust, which keeps a map of records. A photo that shows the bib is the most useful.",
+          "Pine martens and their dens are protected by the Wildlife and Countryside Act 1981 and must not be disturbed without a licence. If you come across a den or a den box, move away, and keep the exact spot out of anything you post online.",
+        ],
+      },
+    ],
+    tags: ["pine marten", "Grizedale", "Rusland Valley", "Thirlmere", "reintroduction", "mammals"],
+    links: [
+      { href: "/mammals/pine-marten", label: "Pine marten: species guide" },
+      { href: "/nature/grizedale-forest", label: "Grizedale Forest: squirrels, deer and red\u00a0kites" },
+      { href: "/seasonal/red-squirrel-watching", label: "Red squirrel watching in the Lake District" },
+      { href: "/mammal-watching-guide", label: "Mammal watching in the Lake District" },
+    ],
+  },
+
+  {
+    slug: "adders-lake-district",
+    category: "species-spotlight",
+    categoryLabel: "Species Spotlights",
+    title: "Adders in the Lake District: When and Where to Look",
+    date: "2026-12-28",
+    metaDescription:
+      "Adders in the Lake District: when they come out of hibernation, reserves that have them, how to tell one from a grass snake, and what to do if you are bitten.",
+    heroLocalSrc: "/images/species/mammals/adder.jpg",
+    heroAlt: "A female adder stretched along a log, with a dark zigzag down her back",
+    intro:
+      "Adders live on the bogs, heaths and moors in and around the Lake District. The first warm days of March are the easiest time to see one, when they come out of hibernation and lie in the sun. Even then you need some luck: the National Park Authority tells walkers they will be lucky to spot one. This is when to look, which reserves have them, and what to do about a bite.",
+    sections: [
+      {
+        heading: "When adders come out",
+        body: [
+          "Cumbria Wildlife Trust says adders hibernate from October and emerge on the first warm days of March. They need the sun to warm up, so look for them basking on a log or beside a warm rock. The Amphibian and Reptile Conservation Trust (ARC) puts the end of hibernation at around February, depending on local conditions.",
+          "Mating follows in April and May. Males duel for a female in a display known as the dance of the adders. Females do not lay eggs. They give birth to live young in August or September.",
+        ],
+      },
+      {
+        heading: "Foulshaw Moss, near Witherslack",
+        body: [
+          "Cumbria Wildlife Trust says adders are present in large numbers at Foulshaw Moss, a peat bog on the southern edge of the Lake District (LA11 6SN). In spring it suggests looking for them basking near the boardwalk. Ticks are common there too, so check yourself afterwards. Entry is free, the car park is small, and dogs must be on a\u00a0lead.",
+          "Stay on the boardwalk. The ground beside it is very soft, with deep water in places. On 28 December 2026 the Trust's page said the boardwalks were closed because the weather had made them extremely slippery, so check it before you go.",
+        ],
+      },
+      {
+        heading: "Other reserves with adders",
+        body: [
+          "Meathop Moss, also near Witherslack (LA11 6RE), is another Cumbria Wildlife Trust bog where visitors are told to watch for adders. The path out to the open moss and back is 1 km, and dogs go on a lead.",
+          "Two more are north of the National Park, towards the Solway. At Drumburgh Moss (CA7 5DR), Cumbria Wildlife Trust says summer is the time to find adders and common lizards basking. Finglandrigg Woods, a National Nature Reserve about 8 miles west of Carlisle, lists the adder among its rarer species. Natural England asks for dogs to be kept on a lead there at all times, because a disturbed adder could\u00a0bite.",
+        ],
+      },
+      {
+        heading: "Adder, grass snake or slow worm?",
+        body: [
+          "An adder is a short, stocky snake, 60 to 80 cm long, with a bold dark zigzag down its back and a red eye. Males are more silvery grey and females light or reddish brown. A few are black all over.",
+          "A grass snake is longer, sometimes more than a metre, and olive green with dark spots and a black and yellow collar. It is not venomous, and it often lives in wetlands. A slow worm has a bronze sheen and no zigzag, and is a legless lizard, not a snake. West Cumbria Rivers Trust says these three and the common lizard are the four reptiles found in Cumbria.",
+        ],
+      },
+      {
+        heading: "Watching without disturbing them",
+        body: [
+          "The Woodland Trust says adders are sensitive to vibration and slip away when they feel footsteps. Walk slowly, stop often, and look a few metres ahead along the sunny edge of the path. If you find one, stay where you are and let it settle.",
+          "Never try to touch or move one. Cumbria Wildlife Trust says most bites happen when an adder is trodden on or picked up. It is against the law to kill or injure an adder on purpose, and ARC calls the species a major conservation concern because of its recent\u00a0declines.",
+        ],
+      },
+      {
+        heading: "If an adder bites you",
+        body: [
+          "The NHS says to call 999 or go to A&E immediately if you think you have been bitten by a snake. Do not drive yourself. Most snake bites in the UK are not serious and can be treated. ARC puts the number of recorded deaths from adder bites at about ten in the last 100 years.",
+          "While you wait, the NHS says to stay calm, keep the bitten part as still as you can, loosen clothes and take off jewellery near the bite. Take paracetamol for pain, not aspirin or ibuprofen. Do not suck or cut the bite, do not tie anything tightly round the limb, and do not go near the snake again.",
+        ],
+      },
+      {
+        heading: "If an adder bites your dog",
+        body: [
+          "Treat it as an emergency. The vet charity PDSA says to keep the dog as still as possible, leave the bite alone without a bandage or tourniquet, and phone your vet to say you are on the way. If you can, bring the car to the dog, or carry it.",
+          "Most dogs recover with treatment, but some bites are fatal. PDSA says bites happen from February to October and are most common from June to August. On ground known for adders, keep your dog on the path and on a\u00a0lead.",
+        ],
+      },
+    ],
+    tags: ["adder", "snakes", "Foulshaw Moss", "Meathop Moss", "reptiles", "spring"],
+    links: [
+      { href: "/mammals/adder", label: "Adder: species guide" },
+      { href: "/nature/foulshaw-moss", label: "Foulshaw Moss: ospreys and bog plants" },
+      { href: "/upland-habitats", label: "Upland habitats of the Lake District" },
+      { href: "/blog/wildlife-hides-lake-district", label: "Wildlife hides in and around the Lake District" },
+    ],
+  },
+
+  {
     slug: "otters-lake-district",
     category: "species-spotlight",
     categoryLabel: "Species Spotlights",
